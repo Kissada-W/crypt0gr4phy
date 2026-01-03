@@ -1,7 +1,16 @@
 [project]
-name = "01-cryptography"
+name = "crypto-labs"
 version = "0.1.0"
-description = "Add your description here"
+description = "Cryptography I toolkit - Stanford course assignments and security experiments"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "cryptography>=42.0.0",
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["src/crypto_labs/tests"]
+
+

@@ -55,9 +55,59 @@ This repository is designed as both:
 ---
 
 ## 🗂 Project Structure
-<!--
-TODO: add project structure
--->
+
+```text
+01-cryptography/
+├── src/crypto_labs/
+│   ├── symmetric/          # Symmetric primitives & constructions
+│   │   ├── aes.py          # AES block cipher (PRP wrapper)
+│   │   ├── modes.py        # CBC and CTR mode implementations
+│   │   └── one_time_pad.py # Perfect secrecy demonstration
+│   │
+│   ├── asymmetric/         # Public-key cryptography
+│   │   ├── rsa.py          # Textbook RSA (educational)
+│   │   └── diffie_hellman.py # DH key exchange
+│   │
+│   ├── hash/               # Hash functions & MACs
+│   │   ├── sha256.py       # SHA-256 implementation
+│   │   └── mac.py          # MAC/HMAC constructions
+│   │
+│   ├── attacks/            # Cryptographic attacks
+│   │   ├── otp_reuse.py    # Two-time pad attack
+│   │   ├── padding_oracle.py # CBC padding oracle
+│   │   ├── timing_attack.py  # Side-channel demonstration
+│   │   └── length_extension.py # Hash extension attack
+│   │
+│   ├── experiments/        # Security games & formal tests
+│   │   ├── security_games.py # IND-CPA framework
+│   │   └── indistinguishability.py # Perfect secrecy tests
+│   │
+│   ├── utils/              # Shared utilities
+│   │   ├── bytes_utils.py  # XOR, hex conversion
+│   │   ├── math_utils.py   # Modular arithmetic
+│   │   ├── padding.py      # PKCS#7 padding
+│   │   └── random.py       # Key/IV generation
+│   │
+│   ├── solutions/          # Course assignment solutions
+│   │   ├── week1_solution.py
+│   │   ├── week2_solution.py
+│   │   └── week3_solution.py
+│   │
+│   └── tests/              # Test suite
+│       ├── test_symmetric.py
+│       ├── test_asymmetric.py
+│       ├── test_attacks.py
+│       ├── test_experiments.py
+│       └── test_utils.py
+│
+├── assign/                 # Original assignment descriptions
+├── reports/                # Weekly learning reports
+├── docs/                   # API documentation
+├── README.md
+├── REFLECTION.md           # Learning reflections
+├── APPENDIX_ASSIGNMENTS.md # Course mapping
+└── pyproject.toml
+```
 
 The project is intentionally modular to reflect **real-world cryptographic libraries** and to keep security boundaries explicit.
 
